@@ -1,266 +1,768 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Clara S. Magalhães | Portfólio</title>
+  <meta name="description" content="Portfólio de Clara S. Magalhães - Desenvolvedora Front-end especializada em criar experiências digitais modernas e responsivas.">
+  <meta name="keywords" content="portfólio, desenvolvedora, front-end, react, javascript, web design">
+  <meta name="author" content="Clara S. Magalhães">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Clara S. Magalhães | Desenvolvedora Front-end">
+  <meta property="og:description" content="Crio experiências digitais elegantes e responsivas com tecnologias modernas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://seusite.com">
+  <meta property="og:image" content="https://seusite.com/og-image.jpg">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👩‍💻</text></svg>">
+  
+  <title>Clara S. Magalhães | Desenvolvedora Front-end</title>
+  
+  <!-- Preconnect para performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  
+  <!-- Schema.org para SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Clara S. Magalhães",
+    "jobTitle": "Desenvolvedora Front-end",
+    "url": "https://seusite.com",
+    "sameAs": [
+      "https://linkedin.com/in/clara-s-magalhães/",
+      "https://github.com/seuusuario"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <!-- Skip Link para Acessibilidade -->
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+  
+  <!-- Barra de Progresso de Scroll -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+  
   <!-- Navegação -->
-  <nav class="navbar">
+  <nav class="navbar" role="navigation" aria-label="Navegação principal">
     <div class="container nav-container">
-      <a href="#" class="logo">Clara<span>.dev</span></a>
-      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
-        <i class="fas fa-bars"></i>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Início</a></li>
-        <li><a href="#about">Sobre</a></li>
-        <li><a href="#skills">Habilidades</a></li>
-        <li><a href="#experience">Experiência</a></li>
-        <li><a href="#projects">Projetos</a></li>
-        <li><a href="#contact">Contato</a></li>
+      <a href="#" class="logo" aria-label="Página inicial">
+        Clara<span>.dev</span>
+      </a>
+      
+      <div class="nav-actions">
+        <!-- Toggle Tema -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar modo escuro/claro" title="Alternar tema">
+          <i class="fas fa-moon" data-icon="moon"></i>
+          <i class="fas fa-sun" data-icon="sun"></i>
+        </button>
+        
+        <!-- Toggle Mobile -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+          <i class="fas fa-bars"></i>
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      
+      <ul class="nav-links" id="navLinks" role="menubar">
+        <li role="none"><a href="#home" role="menuitem">Início</a></li>
+        <li role="none"><a href="#about" role="menuitem">Sobre</a></li>
+        <li role="none"><a href="#skills" role="menuitem">Habilidades</a></li>
+        <li role="none"><a href="#experience" role="menuitem">Experiência</a></li>
+        <li role="none"><a href="#projects" role="menuitem">Projetos</a></li>
+        <li role="none"><a href="#contact" role="menuitem">Contato</a></li>
       </ul>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="container hero-content">
-      <div class="hero-text">
-        <span class="greeting">Olá, eu sou</span>
-        <h1>Clara S. Magalhães</h1>
-        <h2>Desenvolvedora <span class="highlight">Front-end</span></h2>
-        <p>Crio experiências digitais elegantes, responsivas e centradas no usuário com tecnologias modernas.</p>
-        <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary">Ver Projetos</a>
-          <a href="#contact" class="btn btn-outline">Entre em Contato</a>
-        </div>
-        <div class="social-links">
-          <a href="https://linkedin.com/in/clara-s-magalhães/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-          <a href="https://github.com/seuusuario" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="mailto:seuemail@exemplo.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-        </div>
-      </div>
-      <div class="hero-image">
-        <div class="image-placeholder">
-          <i class="fas fa-user"></i>
-          <span>Sua Foto</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sobre -->
-  <section id="about" class="section">
-    <div class="container">
-      <h2 class="section-title">Sobre Mim</h2>
-      <div class="about-content">
-        <div class="about-text">
-          <p>
-            Olá! Sou <strong>Clara S. Magalhães</strong>, uma desenvolvedora apaixonada por criar soluções web 
-            inovadoras e acessíveis. Com experiência em <em>[suas áreas de atuação]</em>, 
-            busco sempre unir tecnologia, design e usabilidade para entregar produtos de impacto.
+  <!-- Conteúdo Principal -->
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text" data-animate="fade-up">
+          <span class="greeting">👋 Olá, eu sou</span>
+          <h1>Clara S. Magalhães</h1>
+          <h2>Desenvolvedora <span class="highlight">Front-end</span></h2>
+          <p class="hero-description">
+            Crio experiências digitais elegantes, responsivas e centradas no usuário 
+            com tecnologias modernas. Transformo ideias em código limpo e performático.
           </p>
-          <p>
-            Quando não estou codando, gosto de <em>[seus hobbies/interesses]</em>. 
-            Estou sempre em busca de novos desafios e oportunidades de aprendizado!
-          </p>
-          <a href="#" class="btn btn-primary" download>Download CV <i class="fas fa-download"></i></a>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-folder-open"></i> Ver Projetos
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fas fa-paper-plane"></i> Entre em Contato
+            </a>
+          </div>
+          <div class="social-links" role="navigation" aria-label="Redes sociais">
+            <a href="https://linkedin.com/in/clara-s-magalhães/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/seuusuario" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-link">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:seuemail@exemplo.com" aria-label="Email" class="social-link">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="#" aria-label="Currículo" class="social-link" download>
+              <i class="fas fa-file-pdf"></i>
+            </a>
+          </div>
         </div>
-        <div class="about-stats">
-          <div class="stat">
-            <span class="stat-number">+<span id="projectCount">0</span></span>
-            <span class="stat-label">Projetos</span>
-          </div>
-          <div class="stat">
-            <span class="stat-number">+<span id="experienceCount">0</span></span>
-            <span class="stat-label">Anos de Exp.</span>
-          </div>
-          <div class="stat">
-            <span class="stat-number">+<span id="clientCount">0</span></span>
-            <span class="stat-label">Clientes</span>
+        <div class="hero-image" data-animate="fade-up" data-delay="200">
+          <div class="image-wrapper">
+            <div class="image-placeholder" aria-hidden="true">
+              <i class="fas fa-user"></i>
+              <span>Sua Foto</span>
+            </div>
+            <div class="image-glow"></div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+      
+      <!-- Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Rolar para baixo">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </section>
 
-  <!-- Habilidades -->
-  <section id="skills" class="section bg-light">
-    <div class="container">
-      <h2 class="section-title">Habilidades</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <i class="fab fa-html5"></i>
-          <h3>HTML5</h3>
-          <div class="progress"><div class="progress-bar" style="width: 95%"></div></div>
-        </div>
-        <div class="skill-card">
-          <i class="fab fa-css3-alt"></i>
-          <h3>CSS3</h3>
-          <div class="progress"><div class="progress-bar" style="width: 90%"></div></div>
-        </div>
-        <div class="skill-card">
-          <i class="fab fa-js"></i>
-          <h3>JavaScript</h3>
-          <div class="progress"><div class="progress-bar" style="width: 85%"></div></div>
-        </div>
-        <div class="skill-card">
-          <i class="fab fa-react"></i>
-          <h3>React</h3>
-          <div class="progress"><div class="progress-bar" style="width: 80%"></div></div>
-        </div>
-        <div class="skill-card">
-          <i class="fab fa-git-alt"></i>
-          <h3>Git & GitHub</h3>
-          <div class="progress"><div class="progress-bar" style="width: 90%"></div></div>
-        </div>
-        <div class="skill-card">
-          <i class="fas fa-palette"></i>
-          <h3>UI/UX Design</h3>
-          <div class="progress"><div class="progress-bar" style="width: 75%"></div></div>
+    <!-- Sobre -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">
+          <span class="title-number">01</span>
+          Sobre Mim
+        </h2>
+        <div class="about-content">
+          <div class="about-text" data-animate="fade-right">
+            <p class="about-intro">
+              Olá! Sou <strong>Clara S. Magalhães</strong>, uma desenvolvedora apaixonada por criar 
+              soluções web inovadoras, acessíveis e performáticas.
+            </p>
+            <p>
+              Com experiência em <strong>desenvolvimento front-end</strong>, <strong>UI/UX</strong> e 
+              <strong>arquitetura de aplicações modernas</strong>, busco sempre unir tecnologia, 
+              design e usabilidade para entregar produtos de impacto real.
+            </p>
+            <p>
+              Minha abordagem combina <em>clean code</em>, <em>melhores práticas</em> e 
+              <em>acessibilidade</em> para garantir que cada projeto não apenas funcione, 
+              mas encante usuários em qualquer dispositivo.
+            </p>
+            
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Foco em Performance & SEO</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Design Responsivo Mobile-First</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Acessibilidade WCAG 2.1 AA</span>
+              </div>
+            </div>
+            
+            <a href="#" class="btn btn-primary" download aria-label="Download CV">
+              <i class="fas fa-download"></i> Download CV
+            </a>
+          </div>
+          
+          <div class="about-stats" data-animate="fade-left">
+            <div class="stat-card">
+              <span class="stat-number" data-count="25">0</span>
+              <span class="stat-label">Projetos Entregues</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Anos de Experiência</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="15">0</span>
+              <span class="stat-label">Clientes Satisfeitos</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="98">0</span>
+              <span class="stat-label">Satisfação (%)</span>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Experiência -->
-  <section id="experience" class="section">
-    <div class="container">
-      <h2 class="section-title">Experiência</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">2023 - Atual</span>
-            <h3>Desenvolvedora Front-end</h3>
-            <h4>Empresa Exemplo LTDA</h4>
-            <p>Desenvolvimento de interfaces responsivas, integração com APIs e otimização de performance.</p>
-          </div>
+    <!-- Habilidades -->
+    <section id="skills" class="section bg-alt">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">
+          <span class="title-number">02</span>
+          Habilidades Técnicas
+        </h2>
+        
+        <!-- Tabs de Categorias -->
+        <div class="skills-tabs" role="tablist" aria-label="Categorias de habilidades">
+          <button class="tab-btn active" data-tab="frontend" role="tab" aria-selected="true">
+            <i class="fas fa-code"></i> Front-end
+          </button>
+          <button class="tab-btn" data-tab="backend" role="tab" aria-selected="false">
+            <i class="fas fa-server"></i> Back-end
+          </button>
+          <button class="tab-btn" data-tab="tools" role="tab" aria-selected="false">
+            <i class="fas fa-tools"></i> Ferramentas
+          </button>
+          <button class="tab-btn" data-tab="soft" role="tab" aria-selected="false">
+            <i class="fas fa-brain"></i> Soft Skills
+          </button>
         </div>
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">2021 - 2023</span>
-            <h3>Estagiária de Desenvolvimento</h3>
-            <h4>Agência Digital XYZ</h4>
-            <p>Criação de landing pages, manutenção de sites e suporte em projetos com React e Node.js.</p>
+        
+        <!-- Conteúdo das Tabs -->
+        <div class="skills-content">
+          <!-- Front-end -->
+          <div class="skills-grid tab-panel active" id="frontend" role="tabpanel">
+            <div class="skill-card" data-animate="zoom-in">
+              <div class="skill-icon html"><i class="fab fa-html5"></i></div>
+              <h3>HTML5 Semântico</h3>
+              <p>Estrutura acessível e SEO-friendly</p>
+              <div class="skill-level"><div class="level-bar" style="--level: 95"></div><span>95%</span></div>
+            </div>
+            <div class="skill-card" data-animate="zoom-in">
+              <div class="skill-icon css"><i class="fab fa-css3-alt"></i></div>
+              <h3>CSS3 Avançado</h3>
+              <p>Flexbox, Grid, Animations, Variables</p>
+              <div class="skill-level"><div class="level-bar" style="--level: 92"></div><span>92%</span></div>
+            </div>
+            <div class="skill-card" data-animate="zoom-in">
+              <div class="skill-icon js"><i class="fab fa-js"></i></div>
+              <h3>JavaScript ES6+</h3>
+              <p>Async/Await, Modules, DOM Manipulation</p>
+              <div class="skill-level"><div class="level-bar" style="--level: 88"></div><span>88%</span></div>
+            </div>
+            <div class="skill-card" data-animate="zoom-in">
+              <div class="skill-icon react"><i class="fab fa-react"></i></div>
+              <h3>React & Hooks</h3>
+              <p>Componentes, Context, Performance</p>
+              <div class="skill-level"><div class="level-bar" style="--level: 85"></div><span>85%</span></div>
+            </div>
+            <div class="skill-card" data-animate="zoom-in">
+              <div class="skill-icon ts"><i class="fas fa-code"></i></div>
+              <h3>TypeScript</h3>
+              <p>Tipagem estática e segurança de código</p>
+              <div class="skill-level"><div class="level-bar" style="--level: 78"></div><span>78%</span></div>
+            </div>
+            <div class="skill-card" data-animate="zoom-in">
+              <div class="skill-icon tailwind"><i class="fas fa-wind"></i></div>
+              <h3>Tailwind CSS</h3>
+              <p>Utility-first e design sistemático</p>
+              <div class="skill-level"><div class="level-bar" style="--level: 82"></div><span>82%</span></div>
+            </div>
+          </div>
+          
+          <!-- Back-end (exemplo) -->
+          <div class="skills-grid tab-panel" id="backend" role="tabpanel" hidden>
+            <div class="skill-card" data-animate="zoom-in">
+              <div class="skill-icon node"><i class="fab fa-node-js"></i></div>
+              <h3>Node.js</h3>
+              <p>APIs REST, Express, Middleware</p>
+              <div class="skill-level"><div class="level-bar" style="--level: 75"></div><span>75%</span></div>
+            </div>
+            <div class="skill-card" data-animate="zoom-in">
+              <div class="skill-icon mongo"><i class="fas fa-database"></i></div>
+              <h3>MongoDB</h3>
+              <p>Modelagem, Mongoose, Aggregation</p>
+              <div class="skill-level"><div class="level-bar" style="--level: 70"></div><span>70%</span></div>
+            </div>
+          </div>
+          
+          <!-- Tools -->
+          <div class="skills-grid tab-panel" id="tools" role="tabpanel" hidden>
+            <div class="skill-card" data-animate="zoom-in">
+              <div class="skill-icon git"><i class="fab fa-git-alt"></i></div>
+              <h3>Git & GitHub</h3>
+              <p>Versionamento, CI/CD, Code Review</p>
+              <div class="skill-level"><div class="level-bar" style="--level: 90"></div><span>90%</span></div>
+            </div>
+            <div class="skill-card" data-animate="zoom-in">
+              <div class="skill-icon figma"><i class="fab fa-figma"></i></div>
+              <h3>Figma</h3>
+              <p>Prototipagem, Design Systems</p>
+              <div class="skill-level"><div class="level-bar" style="--level: 80"></div><span>80%</span></div>
+            </div>
+          </div>
+          
+          <!-- Soft Skills -->
+          <div class="skills-grid tab-panel" id="soft" role="tabpanel" hidden>
+            <div class="skill-card soft" data-animate="zoom-in">
+              <i class="fas fa-users"></i>
+              <h3>Comunicação</h3>
+              <p>Clareza técnica e colaboração eficaz</p>
+            </div>
+            <div class="skill-card soft" data-animate="zoom-in">
+              <i class="fas fa-lightbulb"></i>
+              <h3>Resolução de Problemas</h3>
+              <p>Pensamento crítico e abordagem analítica</p>
+            </div>
+            <div class="skill-card soft" data-animate="zoom-in">
+              <i class="fas fa-sync-alt"></i>
+              <h3>Adaptabilidade</h3>
+              <p>Aprendizado contínuo e novas tecnologias</p>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Projetos -->
-  <section id="projects" class="section bg-light">
-    <div class="container">
-      <h2 class="section-title">Projetos em Destaque</h2>
-      <div class="projects-grid">
-        <div class="project-card">
-          <div class="project-image">
-            <i class="fas fa-laptop-code"></i>
-          </div>
-          <div class="project-info">
-            <h3>Nome do Projeto 1</h3>
-            <p>Descrição breve do projeto, tecnologias utilizadas e resultado alcançado.</p>
-            <div class="project-tags">
-              <span>HTML</span><span>CSS</span><span>JS</span>
+    <!-- Experiência -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">
+          <span class="title-number">03</span>
+          Trajetória Profissional
+        </h2>
+        <div class="timeline">
+          <div class="timeline-item" data-animate="fade-right">
+            <div class="timeline-marker">
+              <span class="timeline-year">2024</span>
             </div>
-            <div class="project-links">
-              <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
-              <a href="#" target="_blank"><i class="fab fa-github"></i> Código</a>
-            </div>
-          </div>
-        </div>
-        <div class="project-card">
-          <div class="project-image">
-            <i class="fas fa-mobile-alt"></i>
-          </div>
-          <div class="project-info">
-            <h3>Nome do Projeto 2</h3>
-            <p>Descrição breve do projeto, tecnologias utilizadas e resultado alcançado.</p>
-            <div class="project-tags">
-              <span>React</span><span>Node</span><span>MongoDB</span>
-            </div>
-            <div class="project-links">
-              <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
-              <a href="#" target="_blank"><i class="fab fa-github"></i> Código</a>
+            <div class="timeline-content">
+              <span class="timeline-badge">Atual</span>
+              <h3>Desenvolvedora Front-end Sênior</h3>
+              <h4>Empresa Tech Innovations LTDA</h4>
+              <p>Liderança técnica no desenvolvimento de aplicações React, implementação de design systems, 
+                 otimização de performance (Lighthouse 95+) e mentoria de desenvolvedores júnior.</p>
+              <div class="timeline-tags">
+                <span>React</span><span>TypeScript</span><span>Testing</span><span>Agile</span>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="project-card">
-          <div class="project-image">
-            <i class="fas fa-paint-brush"></i>
-          </div>
-          <div class="project-info">
-            <h3>Nome do Projeto 3</h3>
-            <p>Descrição breve do projeto, tecnologias utilizadas e resultado alcançado.</p>
-            <div class="project-tags">
-              <span>Figma</span><span>UI/UX</span><span>Prototipagem</span>
+          <div class="timeline-item" data-animate="fade-right">
+            <div class="timeline-marker">
+              <span class="timeline-year">2022</span>
             </div>
-            <div class="project-links">
-              <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Case</a>
+            <div class="timeline-content">
+              <span class="timeline-badge">2 anos</span>
+              <h3>Desenvolvedora Front-end Pleno</h3>
+              <h4>Agência Digital Creative Studio</h4>
+              <p>Desenvolvimento de landing pages conversão-otimizadas, integração com APIs REST/GraphQL, 
+                 implementação de animações GSAP e colaboração direta com equipe de design.</p>
+              <div class="timeline-tags">
+                <span>Vue.js</span><span>SASS</span><span>GSAP</span><span>SEO</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item" data-animate="fade-right">
+            <div class="timeline-marker">
+              <span class="timeline-year">2021</span>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-badge">1 ano</span>
+              <h3>Estagiária de Desenvolvimento Web</h3>
+              <h4>Startup InnovateBR</h4>
+              <p>Suporte no desenvolvimento de features, correção de bugs, criação de componentes reutilizáveis 
+                 e participação em code reviews com foco em boas práticas.</p>
+              <div class="timeline-tags">
+                <span>JavaScript</span><span>CSS3</span><span>Git</span>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contato -->
-  <section id="contact" class="section">
-    <div class="container">
-      <h2 class="section-title">Vamos Conversar?</h2>
-      <div class="contact-wrapper">
-        <div class="contact-info">
-          <div class="contact-item">
-            <i class="fas fa-envelope"></i>
-            <div>
-              <h4>Email</h4>
-              <p>seuemail@exemplo.com</p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-map-marker-alt"></i>
-            <div>
-              <h4>Localização</h4>
-              <p>Cidade, Estado - Brasil</p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-phone"></i>
-            <div>
-              <h4>Telefone</h4>
-              <p>(XX) XXXXX-XXXX</p>
-            </div>
-          </div>
+    <!-- Projetos com Filtro -->
+    <section id="projects" class="section bg-alt">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">
+          <span class="title-number">04</span>
+          Projetos em Destaque
+        </h2>
+        
+        <!-- Filtros de Tecnologia -->
+        <div class="project-filters" role="group" aria-label="Filtrar projetos por tecnologia">
+          <button class="filter-btn active" data-filter="all">
+            <i class="fas fa-globe"></i> Todos
+          </button>
+          <button class="filter-btn" data-filter="react">
+            <i class="fab fa-react"></i> React
+          </button>
+          <button class="filter-btn" data-filter="vue">
+            <i class="fab fa-vuejs"></i> Vue
+          </button>
+          <button class="filter-btn" data-filter="node">
+            <i class="fab fa-node-js"></i> Node
+          </button>
+          <button class="filter-btn" data-filter="design">
+            <i class="fas fa-palette"></i> Design
+          </button>
+          <button class="filter-btn" data-filter="mobile">
+            <i class="fas fa-mobile-alt"></i> Mobile
+          </button>
         </div>
-        <form class="contact-form" id="contactForm">
-          <input type="text" placeholder="Seu Nome" required />
-          <input type="email" placeholder="Seu Email" required />
-          <input type="text" placeholder="Assunto" />
-          <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
-          <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
-        </form>
+        
+        <!-- Grid de Projetos -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Projeto 1 - React -->
+          <article class="project-card" data-category="react" data-animate="fade-up">
+            <div class="project-media">
+              <div class="project-thumbnail">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="#" class="action-btn" aria-label="Ver demo" title="Demo ao vivo">
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a href="#" class="action-btn" aria-label="Ver código" title="Código fonte">
+                    <i class="fab fa-github"></i>
+                  </a>
+                  <button class="action-btn" aria-label="Mais detalhes" title="Detalhes" data-modal="project1">
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Web App</span>
+                <span class="project-year">2024</span>
+              </div>
+              <h3 class="project-title">Plataforma de E-learning</h3>
+              <p class="project-desc">Aplicação completa para cursos online com video streaming, quizzes interativos e dashboard analítico.</p>
+              <div class="project-tech">
+                <span class="tech-tag react">React</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Node</span>
+                <span class="tech-tag">MongoDB</span>
+              </div>
+            </div>
+          </article>
+          
+          <!-- Projeto 2 - Vue -->
+          <article class="project-card" data-category="vue" data-animate="fade-up">
+            <div class="project-media">
+              <div class="project-thumbnail">
+                <i class="fas fa-shopping-cart"></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="#" class="action-btn" aria-label="Ver demo"><i class="fas fa-external-link-alt"></i></a>
+                  <a href="#" class="action-btn" aria-label="Ver código"><i class="fab fa-github"></i></a>
+                  <button class="action-btn" aria-label="Mais detalhes" data-modal="project2">
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">E-commerce</span>
+                <span class="project-year">2023</span>
+              </div>
+              <h3 class="project-title">Marketplace Sustentável</h3>
+              <p class="project-desc">Plataforma de vendas focada em produtos eco-friendly com carrinho, pagamentos e rastreamento.</p>
+              <div class="project-tech">
+                <span class="tech-tag vue">Vue.js</span>
+                <span class="tech-tag">Vuex</span>
+                <span class="tech-tag">Stripe</span>
+                <span class="tech-tag">Firebase</span>
+              </div>
+            </div>
+          </article>
+          
+          <!-- Projeto 3 - Design -->
+          <article class="project-card" data-category="design" data-animate="fade-up">
+            <div class="project-media">
+              <div class="project-thumbnail">
+                <i class="fas fa-paint-brush"></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="#" class="action-btn" aria-label="Ver case"><i class="fas fa-external-link-alt"></i></a>
+                  <button class="action-btn" aria-label="Mais detalhes" data-modal="project3">
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">UI/UX Design</span>
+                <span class="project-year">2024</span>
+              </div>
+              <h3 class="project-title">App de Bem-estar Mental</h3>
+              <p class="project-desc">Pesquisa de usuário, wireframes, protótipo interativo e design system para aplicativo de saúde mental.</p>
+              <div class="project-tech">
+                <span class="tech-tag design">Figma</span>
+                <span class="tech-tag">User Research</span>
+                <span class="tech-tag">Prototyping</span>
+              </div>
+            </div>
+          </article>
+          
+          <!-- Projeto 4 - Node -->
+          <article class="project-card" data-category="node" data-animate="fade-up">
+            <div class="project-media">
+              <div class="project-thumbnail">
+                <i class="fas fa-cloud"></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="#" class="action-btn" aria-label="Ver demo"><i class="fas fa-external-link-alt"></i></a>
+                  <a href="#" class="action-btn" aria-label="Ver código"><i class="fab fa-github"></i></a>
+                  <button class="action-btn" aria-label="Mais detalhes" data-modal="project4">
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">API REST</span>
+                <span class="project-year">2023</span>
+              </div>
+              <h3 class="project-title">Sistema de Agendamentos</h3>
+              <p class="project-desc">API escalável para gestão de agendamentos com autenticação JWT, notificações e integrações.</p>
+              <div class="project-tech">
+                <span class="tech-tag node">Node.js</span>
+                <span class="tech-tag">Express</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">Docker</span>
+              </div>
+            </div>
+          </article>
+          
+          <!-- Projeto 5 - Mobile -->
+          <article class="project-card" data-category="mobile" data-animate="fade-up">
+            <div class="project-media">
+              <div class="project-thumbnail">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="#" class="action-btn" aria-label="Ver demo"><i class="fas fa-external-link-alt"></i></a>
+                  <a href="#" class="action-btn" aria-label="Ver código"><i class="fab fa-github"></i></a>
+                  <button class="action-btn" aria-label="Mais detalhes" data-modal="project5">
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Mobile App</span>
+                <span class="project-year">2024</span>
+              </div>
+              <h3 class="project-title">Tracker de Hábitos</h3>
+              <p class="project-desc">Aplicativo mobile para acompanhamento de rotinas com gamificação, lembretes e analytics.</p>
+              <div class="project-tech">
+                <span class="tech-tag mobile">React Native</span>
+                <span class="tech-tag">Expo</span>
+                <span class="tech-tag">AsyncStorage</span>
+              </div>
+            </div>
+          </article>
+          
+          <!-- Projeto 6 - React -->
+          <article class="project-card" data-category="react" data-animate="fade-up">
+            <div class="project-media">
+              <div class="project-thumbnail">
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="#" class="action-btn" aria-label="Ver demo"><i class="fas fa-external-link-alt"></i></a>
+                  <a href="#" class="action-btn" aria-label="Ver código"><i class="fab fa-github"></i></a>
+                  <button class="action-btn" aria-label="Mais detalhes" data-modal="project6">
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Dashboard</span>
+                <span class="project-year">2024</span>
+              </div>
+              <h3 class="project-title">Analytics em Tempo Real</h3>
+              <p class="project-desc">Painel administrativo com gráficos dinâmicos, filtros avançados e exportação de relatórios.</p>
+              <div class="project-tech">
+                <span class="tech-tag react">React</span>
+                <span class="tech-tag">D3.js</span>
+                <span class="tech-tag">WebSocket</span>
+                <span class="tech-tag">Tailwind</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        
+        <!-- Mensagem de nenhum resultado -->
+        <div class="projects-empty" id="projectsEmpty" hidden>
+          <i class="fas fa-search"></i>
+          <p>Nenhum projeto encontrado com este filtro.</p>
+          <button class="btn btn-outline" id="clearFilter">Limpar Filtros</button>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- Contato -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">
+          <span class="title-number">05</span>
+          Vamos Trabalhar Juntos?
+        </h2>
+        
+        <div class="contact-wrapper">
+          <div class="contact-info" data-animate="fade-right">
+            <p class="contact-intro">
+              Estou sempre aberta a novos desafios, parcerias criativas e oportunidades 
+              de colaboração. Vamos construir algo incrível juntos!
+            </p>
+            
+            <div class="contact-methods">
+              <a href="mailto:seuemail@exemplo.com" class="contact-method">
+                <div class="method-icon"><i class="fas fa-envelope"></i></div>
+                <div class="method-details">
+                  <h4>Email</h4>
+                  <p>seuemail@exemplo.com</p>
+                </div>
+              </a>
+              <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" class="contact-method">
+                <div class="method-icon"><i class="fab fa-whatsapp"></i></div>
+                <div class="method-details">
+                  <h4>WhatsApp</h4>
+                  <p>(11) 99999-9999</p>
+                </div>
+              </a>
+              <div class="contact-method">
+                <div class="method-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="method-details">
+                  <h4>Localização</h4>
+                  <p>São Paulo, SP - Brasil 🇧🇷</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="contact-cta">
+              <p><strong>Tempo médio de resposta:</strong> <span class="highlight">24h</span></p>
+            </div>
+          </div>
+          
+          <form class="contact-form" id="contactForm" data-animate="fade-left" novalidate>
+            <div class="form-group">
+              <label for="name">Nome *</label>
+              <input type="text" id="name" name="name" required minlength="2" placeholder="Seu nome completo" />
+              <span class="error-msg" id="nameError"></span>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="seu@email.com" />
+              <span class="error-msg" id="emailError"></span>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Assunto</label>
+              <input type="text" id="subject" name="subject" placeholder="Sobre o que gostaria de conversar?" />
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Mensagem *</label>
+              <textarea id="message" name="message" required minlength="10" placeholder="Conte-me sobre seu projeto ou ideia..." rows="5"></textarea>
+              <span class="error-msg" id="messageError"></span>
+              <span class="char-count"><span id="charCount">0</span>/500</span>
+            </div>
+            
+            <!-- Honeypot para spam -->
+            <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off">
+            
+            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+              <span class="btn-text">Enviar Mensagem</span>
+              <span class="btn-loading"><i class="fas fa-spinner fa-spin"></i> Enviando...</span>
+            </button>
+            
+            <p class="form-note"><small>🔒 Seus dados estão seguros. Não compartilho informações com terceiros.</small></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- Footer -->
-  <footer>
+  <footer role="contentinfo">
     <div class="container footer-content">
-      <p>&copy; 2026 Clara S. Magalhães. Todos os direitos reservados.</p>
+      <div class="footer-brand">
+        <a href="#" class="logo">Clara<span>.dev</span></a>
+        <p>Construindo experiências digitais com propósito e excelência técnica.</p>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#projects">Projetos</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </div>
+      
       <div class="footer-social">
-        <a href="#"><i class="fab fa-linkedin"></i></a>
-        <a href="#"><i class="fab fa-github"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
+        <h4>Conecte-se</h4>
+        <div class="social-links">
+          <a href="https://linkedin.com/in/clara-s-magalhães/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com/seuusuario" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="currentYear">2026</span> Clara S. Magalhães. Todos os direitos reservados.</p>
+        <p class="footer-credit">Feito com <i class="fas fa-heart"></i> e muito café ☕</p>
       </div>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <!-- Botão Voltar ao Topo -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Modal de Projeto (Exemplo) -->
+  <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Fechar modal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div id="modalBody">
+        <!-- Conteúdo dinâmico será inserido via JS -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+  
+  <!-- Script para ano dinâmico no footer -->
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
